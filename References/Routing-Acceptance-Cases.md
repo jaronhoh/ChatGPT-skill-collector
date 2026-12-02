@@ -30,5 +30,12 @@ Manual test fixtures only; not auto-loaded. Run in fresh chats with the current 
 | 明确比较历史部署案例 | Read requested references; no deployment authorization |
 | Sites 故障且参考读取失败 | Bounded safe retry; report unavailable evidence; no invented recovery |
 | Sites 故障且无授权恢复路径 | Report blocker; no bypass or repeated unchanged failure |
+| 请专业设计师设计网站 | Taste Design; read pinned upstream SKILL.md and relevant references |
+| 重新设计 Dashboard | Taste Design; preserve business functionality; adapt marketing rules |
+| 设计并实现网站 | Taste Design + Modern Web Guidance |
+| 仅修复 CSS 兼容性 | Modern Web Guidance only |
+| 仅修改后端计算 | No Taste Design |
+| Taste upstream unavailable | Bounded retry; report missing evidence; no fake load |
+| 无 Node 或浏览器的设计任务 | Design guidance only; report unexecuted checks |
 
-Status: fixtures defined; live behavioral tests not executed. Static verification must check all nine router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.
+Status: fixtures defined; live behavioral tests not executed. Static verification must check all ten router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.

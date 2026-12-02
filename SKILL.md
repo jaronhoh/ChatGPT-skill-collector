@@ -1,19 +1,19 @@
 ---
 name: skill-collector-router
 description: 按明确任务选择远程 Skill；GitHub-only 使用当前 Chat；不包含 ChatGPT Sites 部署流程；实际部署故障按需查阅历史参考。
-version: '4.5'
-updated: '2026-11-26'
+version: '4.6'
+updated: '2026-12-02'
 source_type: original
 original_author: ChatGPT-skill-collector
 source_url: https://github.com/jaronhoh/ChatGPT-skill-collector/blob/main/SKILL.md
 source_status: local_original
-source_audit_date: '2026-11-26'
+source_audit_date: '2026-12-02'
 upstream_version: null
 upstream_commit: null
 license: null
 ---
 
-# Skill Collector — Minimal Router v4.5
+# Skill Collector — Minimal Router v4.6
 
 只按用户明确的交付目标加载对应 Skill；普通 GitHub 操作、后端代码修改与测试无需加载专项 Skill。Web 前端 UI / CSS / 浏览器端 JS 开发或审查可按需加载 Modern Web Guidance。必须实际读取匹配文件，记录路径与版本；无法读取时如实报告。
 
@@ -24,12 +24,14 @@ license: null
 | 用户明确使用 C2C 连接工作流 | [Codex with ChatGPT](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/Process%20Rules/skill_Codex_With_ChatGPT_2026-11-05.md) |
 | 明确导出/恢复对话 JSON，或单独说「继续对话」 | [Continue Conversation](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/Process%20Rules/skill_Continue_Conversation_2026-11-05.md) |
 | 明确涉及 HTML/CSS、浏览器端 JavaScript、Web UI、响应式布局、前端性能或无障碍的实际开发与审查（不含纯后端/部署） | [Modern Web Guidance — Adapter](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/Development/skill_Modern_Web_Guidance_2026-11-26.md) |
+| 明确要求专业网站/UI/UX 设计、视觉优化、重设计或设计审查（含 Dashboard） | [Taste Design — Remote Adapter](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/Design/skill_Taste_Design_2026-12-02.md) |
 | 实际发生开发、GitHub、CI 或测试故障，要求恢复/断点续跑 | [Development Recovery](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/Process%20Rules/skill_Development_Deployment_Recovery_2026-11-08.md) |
 | 明确指定 Ponytail 或其 full/lite/ultra/off/review/audit/debt/gain/help 模式（含连字符形式）；普通审查不触发 | [Ponytail](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/Process%20Rules/skill_Ponytail_ChatGPT_2026-11-05.md) |
 | 明确查询/更新项目状态或跨对话项目交接 | [Project Handoff](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/Process%20Rules/skill_Project_Handoff_2026-11-05.md) |
 | 明确要求复杂企业架构/系统设计 | [Enterprise System Design](https://raw.githubusercontent.com/jaronhoh/ChatGPT-skill-collector/main/System%20Design/skill_Enterprise_System_Design_2026-11-05.md) |
 
 ## Negative routing
+- Taste Design 仅在明确设计任务时加载；纯设计不自动加载 Modern Web Guidance，设计加实际 Web 实现可同时加载两者。不自动安装上游工具。
 - GitHub-only → 当前 Chat 使用 GitHub Connector；不询问 Work、不自动部署。
 - Modern Web Guidance 仅在相关 Web 前端实现/审查时加载；其上游 CLI 不是 Chat 内置工具，不能假装执行 search/retrieve；不将其规则全局强制到其他专业任务。
 - 仅因文件正文、仓库名或历史聊天提到部署，不触发发布流程。

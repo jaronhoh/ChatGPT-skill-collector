@@ -1,6 +1,6 @@
 # Skill Collector — Maintenance Index
 
-Human-maintained index; not an automatically loaded Skill. Root AGENTS.md governs execution and SKILL.md routes tasks. Snapshot: 2026-12-02. Null means unknown or not applicable, not permission to redistribute.
+Human-maintained index; not an automatically loaded Skill. Root AGENTS.md governs execution and SKILL.md routes tasks. Snapshot: 2026-12-04. Null means unknown or not applicable, not permission to redistribute.
 
 | Skill | Local version | Type | Source | Upstream version | Reviewed commit | Upstream license |
 |---|---|---|---|---|---|---|
@@ -14,9 +14,10 @@ Human-maintained index; not an automatically loaded Skill. Root AGENTS.md govern
 | [project-handoff](Process%20Rules/skill_Project_Handoff_2026-11-05.md) | 3.0 | unknown | [unknown](https://github.com/jaronhoh/ChatGPT-skill-collector/blob/main/Process%20Rules/skill_Project_Handoff_2026-11-05.md) | null | — | null |
 | [enterprise-system-design](System%20Design/skill_Enterprise_System_Design_2026-11-05.md) | 2.1 | derived | [NocoBase (methodology reference)](https://github.com/nocobase/nocobase) | null | — | null |
 | [taste-design-adapter](Design/skill_Taste_Design_2026-12-02.md) | 1.0 | adapted | [Leonxlnx](https://github.com/Leonxlnx/taste-skill) | 2.5.1 | 952435f6 | MIT |
+| [hallmark-design-adapter](Design/skill_Hallmark_Design_2026-12-04.md) | 1.0 | adapted | [Hallmark contributors / Together AI](https://github.com/nutlope/hallmark) | 2.0.0 | 04977e15 | MIT |
 
 ## Deployment references
-- [Historical deployment reports](References/Sites%20Deployment%20Retrospectives/README.md): reference-only routing in SKILL.md v4.6 for actual Sites deployment failures or explicit historical review; not a deployment Skill.
+- [Historical deployment reports](References/Sites%20Deployment%20Retrospectives/README.md): reference-only routing in SKILL.md v4.7 for actual Sites deployment failures or explicit historical review; not a deployment Skill.
 
 ## Maintenance
 - Update this index when changing versions or provenance. Skill front matter is authoritative.

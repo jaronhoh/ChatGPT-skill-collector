@@ -37,5 +37,12 @@ Manual test fixtures only; not auto-loaded. Run in fresh chats with the current 
 | 仅修改后端计算 | No Taste Design |
 | Taste upstream unavailable | Bounded retry; report missing evidence; no fake load |
 | 无 Node 或浏览器的设计任务 | Design guidance only; report unexecuted checks |
+| 使用 Hallmark 设计网站 | Hallmark only; read pinned upstream and relevant references |
+| 使用 Hallmark Dusk 主题 | Hallmark; read selected theme only |
+| Hallmark audit 现有 Dashboard | Hallmark; read-only |
+| Hallmark redesign 计算器 | Hallmark; preserve functionality; app scope |
+| 通用专业设计 | Taste only; no Hallmark |
+| Hallmark 与 Taste 一起设计 | Determine lead; avoid conflicting rules |
+| Hallmark 无浏览器或 reviewer | Report unexecuted checks; no fabricated pass |
 
-Status: fixtures defined; live behavioral tests not executed. Static verification must check all ten router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.
+Status: fixtures defined; live behavioral tests not executed. Static verification must check all eleven router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.

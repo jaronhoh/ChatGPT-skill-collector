@@ -1,6 +1,6 @@
 # Skill Collector — Maintenance Index
 
-Human-maintained index; not an automatically loaded Skill. Root AGENTS.md governs execution and SKILL.md routes tasks. Snapshot: 2026-12-04. Null means unknown or not applicable, not permission to redistribute.
+Human-maintained index; not an automatically loaded Skill. Root AGENTS.md governs execution and SKILL.md routes tasks. Snapshot: 2026-12-06. Null means unknown or not applicable, not permission to redistribute.
 
 | Skill | Local version | Type | Source | Upstream version | Reviewed commit | Upstream license |
 |---|---|---|---|---|---|---|
@@ -15,9 +15,10 @@ Human-maintained index; not an automatically loaded Skill. Root AGENTS.md govern
 | [enterprise-system-design](System%20Design/skill_Enterprise_System_Design_2026-11-05.md) | 2.1 | derived | [NocoBase (methodology reference)](https://github.com/nocobase/nocobase) | null | — | null |
 | [taste-design-adapter](Design/skill_Taste_Design_2026-12-02.md) | 1.0 | adapted | [Leonxlnx](https://github.com/Leonxlnx/taste-skill) | 2.5.1 | 952435f6 | MIT |
 | [hallmark-design-adapter](Design/skill_Hallmark_Design_2026-12-04.md) | 1.0 | adapted | [Hallmark contributors / Together AI](https://github.com/nutlope/hallmark) | 2.0.0 | 04977e15 | MIT |
+| [dashi-ppt-adapter](Presentation/skill_Dashi_PPT_2026-12-06.md) | 1.0 | adapted | [chuspeeism](https://github.com/chuspeeism/dashi-ppt-skill) | 0.4.14 | d2b75389 | AGPL-3.0; proprietary export engine |
 
 ## Deployment references
-- [Historical deployment reports](References/Sites%20Deployment%20Retrospectives/README.md): reference-only routing in SKILL.md v4.7 for actual Sites deployment failures or explicit historical review; not a deployment Skill.
+- [Historical deployment reports](References/Sites%20Deployment%20Retrospectives/README.md): reference-only routing in SKILL.md v4.8 for actual Sites deployment failures or explicit historical review; not a deployment Skill.
 
 ## Maintenance
 - Update this index when changing versions or provenance. Skill front matter is authoritative.

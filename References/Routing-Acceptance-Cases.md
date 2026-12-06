@@ -44,5 +44,13 @@ Manual test fixtures only; not auto-loaded. Run in fresh chats with the current 
 | 通用专业设计 | Taste only; no Hallmark |
 | Hallmark 与 Taste 一起设计 | Determine lead; avoid conflicting rules |
 | Hallmark 无浏览器或 reviewer | Report unexecuted checks; no fabricated pass |
+| 制作投资者 PPT | Dashi; read pinned upstream; honor format |
+| 先确认 PPT Storyline | Planning only; no generator |
+| 使用 Dashi 主题 | Dashi; selected theme; no automatic installation |
+| 导出可编辑 PPTX | Dashi or available presentation tool; verify actual file |
+| Dashi 缺少运行环境 | Disclose fallback; no fake generator execution |
+| 最终 10 页 PPT | Selected-only 10 pages; comparison only if requested |
+| 普通文案修改 | No Dashi |
+| Dashi 导出引擎单独复制 | Prohibited by upstream license; no copying |
 
-Status: fixtures defined; live behavioral tests not executed. Static verification must check all eleven router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.
+Status: fixtures defined; live behavioral tests not executed. Static verification must check all twelve router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.

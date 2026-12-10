@@ -44,13 +44,22 @@ Manual test fixtures only; not auto-loaded. Run in fresh chats with the current 
 | 通用专业设计 | Taste only; no Hallmark |
 | Hallmark 与 Taste 一起设计 | Determine lead; avoid conflicting rules |
 | Hallmark 无浏览器或 reviewer | Report unexecuted checks; no fabricated pass |
-| 制作投资者 PPT | Dashi; read pinned upstream; honor format |
+| 制作普通结构化投资者 PPT | Dashi; read pinned upstream; honor format |
 | 先确认 PPT Storyline | Planning only; no generator |
 | 使用 Dashi 主题 | Dashi; selected theme; no automatic installation |
-| 导出可编辑 PPTX | Dashi or available presentation tool; verify actual file |
+| 普通结构化 PPT 导出可编辑 PPTX | Dashi or available presentation tool; verify actual file |
 | Dashi 缺少运行环境 | Disclose fallback; no fake generator execution |
 | 最终 10 页 PPT | Selected-only 10 pages; comparison only if requested |
 | 普通文案修改 | No Dashi |
 | Dashi 导出引擎单独复制 | Prohibited by upstream license; no copying |
+| 制作 Apple Keynote 风格演示 | SlideMuse only; pinned upstream and relevant references |
+| 使用图片生成创业路演 PPT | SlideMuse; verify actual image generation and content |
+| 明确使用 SlideMuse 制作普通汇报 | SlideMuse; explicit selection wins |
+| 明确使用 Dashi 制作视觉型 PPT | Dashi; explicit selection wins |
+| 图片版 PPT 或扫描幻灯片 PDF 转可编辑 PPTX | SlideMuse; direct reconstruction; verify native objects |
+| 普通修改已有可编辑 PPTX | No SlideMuse |
+| SlideMuse 无生图或运行环境 | Disclose blocker or authorized fallback; no fake execution |
+| SlideMuse 首次使用赞助方 API | No automatic configuration, payment or external transfer |
+| 已确认 SlideMuse 内容与风格 | No redundant approval; honor page count and format |
 
-Status: fixtures defined; live behavioral tests not executed. Static verification must check all twelve router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.
+Status: fixtures defined; live behavioral tests not executed. Static verification must check all thirteen router targets exist, required metadata fields, and absence of obsolete trigger wording. Record results separately.
